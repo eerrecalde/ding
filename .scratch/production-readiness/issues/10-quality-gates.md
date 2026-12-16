@@ -13,4 +13,4 @@ Completion: done
 
 ## Comments
 
-24 November 2026: GitHub Actions was enabled; no workflows, rulesets, branch protection or existing checks were found on main. The [quality workflow run](https://github.com/eerrecalde/my-reminder/actions/runs/45385220126) passed both jobs. Earlier runs surfaced Android SDK setup failures, which were corrected. Local lint probes confirmed that generated build output is ignored and invalid source causes a failure. README documents the toolchain and deferred emulator, physical-device and release checks.
+24 November 2026: GitHub Actions was enabled; no workflows, rulesets, branch protection or existing checks were found on main. The [quality workflow run](https://github.com/eerrecalde/ding/actions/runs/45385220126) passed both jobs. Earlier runs surfaced Android SDK setup failures, which were corrected. Local lint probes confirmed that generated build output is ignored and invalid source causes a failure. README documents the toolchain and deferred emulator, physical-device and release checks.

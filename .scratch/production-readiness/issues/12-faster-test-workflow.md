@@ -16,4 +16,4 @@ Completion: done
 ## Comments
 
 - 2026-11-25 — The current CI workflow already runs fast checks, Android unit tests and a debug build on pushes and pull requests; emulator instrumentation is separate. During ticket 03, Android unit tests took about 14 seconds including Gradle startup, while the full 65-test emulator run took 507.836 seconds and included real timed Alarm and display-sleep checks. Selective routine runs and deliberate full-suite checkpoints should shorten feedback without implying that simulated delivery proves Android delivery.
-- 2026-11-26 — Completed in merge 4279e98. The [routine Android test guidance](../../../README.md#routine-android-tests) records timings, focused and full runs, the failing-test check, and the intermittent language-test failure observed before the passing full run. Physical-device checks remain separate.
+- 2026-11-26 — Completed in merge 4279e98. The [routine Android test guidance](../../../docs/development.md#routine-android-tests) records timings, focused and full runs, the failing-test check, and the intermittent language-test failure observed before the passing full run. Physical-device checks remain separate.
